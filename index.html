@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Boston: Wicked Smaht, Wicked Fun</title>
+<meta name="description" content="A wicked fun case for why Boston is the best college city in America." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦞</text></svg>" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Park your cah. Grab a bubbla. Let's talk.</p>
+    <h1>Boston is <span class="highlight">wicked smaht</span>.<br>You should go to college here.</h1>
+    <p class="sub">35+ colleges. 250,000+ students. One tiny city that punches way, way above its weight.</p>
+    <div class="cta-row">
+      <a href="#reasons" class="btn primary">Why Boston? ↓</a>
+      <a href="#translator" class="btn ghost">Learn the accent →</a>
+    </div>
+  </div>
+  <div class="hero-glow" aria-hidden="true"></div>
+</header>
+
+<section class="stats" aria-label="Boston by the numbers">
+  <div class="stat"><span class="num" data-target="35">0</span><span class="label">colleges &amp; universities</span></div>
+  <div class="stat"><span class="num" data-target="250" data-suffix="k">0</span><span class="label">college students</span></div>
+  <div class="stat"><span class="num" data-target="14" data-suffix="d">0</span><span class="label">MBTA subway lines</span></div>
+  <div class="stat"><span class="num" data-target="4">0</span><span class="label">real seasons a year</span></div>
+  <div class="stat"><span class="num" data-target="11">0</span><span class="label">championship banners since 2001*</span></div>
+</section>
+<p class="asterisk">*we stopped counting, honestly, it felt rude to the rest of the country</p>
+
+<section id="reasons" class="reasons">
+  <h2>The case for Boston</h2>
+  <p class="section-sub">A highly scientific, extremely biased breakdown.</p>
+
+  <div class="card-grid">
+    <article class="card">
+      <div class="emoji">🎓</div>
+      <h3>Academic powerhouse mode</h3>
+      <p>Harvard, MIT, BU, BC, Northeastern, Tufts, Berklee, Emerson — cross-register, borrow a library card, sit in on a guest lecture. The whole city is basically one giant, chaotic, brilliant campus.</p>
+    </article>
+    <article class="card">
+      <div class="emoji">🚇</div>
+      <h3>No car? No problem.</h3>
+      <p>The T isn't fast, but it is yours. Four subway lines, a green line that somehow still runs on faith, and a walkable city where "far away" means twenty minutes.</p>
+    </article>
+    <article class="card">
+      <div class="emoji">🏆</div>
+      <h3>Sports royalty</h3>
+      <p>Fenway Park is older than sliced bread. The Garden has banners for days. Marathon Monday is a city-wide holiday that happens to also be a race.</p>
+    </article>
+    <article class="card">
+      <div class="emoji">🦞</div>
+      <h3>The food scene eats</h3>
+      <p>Lobster rolls, North End cannoli, a Dunkin' on literally every corner, and enough late-night pizza to fuel every all-nighter in recorded history.</p>
+    </article>
+    <article class="card">
+      <div class="emoji">🍂</div>
+      <h3>Actual seasons exist here</h3>
+      <p>Fall foliage that looks fake. Snow days that shut down the whole city. Spring on the Esplanade. Summer on a rooftop. You get all four, dramatically.</p>
+    </article>
+    <article class="card">
+      <div class="emoji">📜</div>
+      <h3>History, everywhere, always</h3>
+      <p>Freedom Trail runs right through campus territory. You can have a tea-themed history joke and a thesis defense on the same walk.</p>
+    </article>
+  </div>
+</section>
+
+<section id="translator" class="translator">
+  <h2>Learn the accent 🎙️</h2>
+  <p class="section-sub">Type a sentence. We'll pahk it in the Havahd Yahd for you.</p>
+  <div class="translator-box">
+    <input id="input-text" type="text" maxlength="140" placeholder="e.g. Park the car in the yard and get me a soda" />
+    <button id="translate-btn" class="btn primary">Translate →</button>
+  </div>
+  <div id="output-text" class="output" aria-live="polite">Your wicked pissah translation will appear here.</div>
+</section>
+
+<section class="quiz-section">
+  <h2>Are you Boston-ready?</h2>
+  <p class="section-sub">One question. High stakes. Click your answer.</p>
+  <div class="quiz-card">
+    <p class="quiz-q">A "regular" coffee from Dunkin' comes with:</p>
+    <div class="quiz-options">
+      <button class="quiz-opt" data-correct="false">Black, no sugar</button>
+      <button class="quiz-opt" data-correct="true">Cream and sugar</button>
+      <button class="quiz-opt" data-correct="false">Oat milk and two pumps of vanilla</button>
+    </div>
+    <p id="quiz-feedback" class="quiz-feedback"></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>Made with 🦞 and mild municipal pride.</p>
+  <p class="fine-print">Not officially endorsed by any college, city hall, or the T (especially not the T).</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
